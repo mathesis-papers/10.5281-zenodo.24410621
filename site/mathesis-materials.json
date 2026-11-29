@@ -1,11 +1,11 @@
 {
-  "schema": "mathesis.materials.v1",
-  "work": "wu-a227244-progressions",
-  "version": 3,
-  "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.24410621",
-  "site_url": "https://papers.trureturing.org/10.5281-zenodo.24410621/",
   "doi": "10.5281/zenodo.24410622",
   "reading": {},
+  "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.24410621",
+  "schema": "mathesis.materials.v1",
+  "site_url": "https://papers.trureturing.org/10.5281-zenodo.24410621/",
   "slides": [],
-  "visualizations": []
+  "version": 3,
+  "visualizations": [],
+  "work": "wu-a227244-progressions"
 }
